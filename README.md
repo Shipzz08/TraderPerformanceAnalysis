@@ -3,6 +3,13 @@
 This notebook explores the relationship between trader performance 
 (Historical Trader Data from Hyperliquid) and Bitcoin Market Sentiment 
 (Fear & Greed Index).
+Dataset Link -
+Historical Trader Data from Hyperliquid- https://drive.google.com/file/d/1IAfLZwu6rJzyWKgBToqwSmmVYU6VbjVs/view?usp=sharing
+
+
+Fear & Greed Index- https://drive.google.com/file/d/1PgQC0tO8XN-wqkNyghWc_-mnrYv_nhSf/view?usp=sharing
+
+
 
 # Files
 - `notebook.ipynb` → Jupyter notebook with full analysis, plots, and models
